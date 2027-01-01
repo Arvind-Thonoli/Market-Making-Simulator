@@ -7,6 +7,11 @@ import matplotlib.pyplot as plt
 import streamlit as st
 from market_sim import SimulationConfig, run_simulation, run_monte_carlo
 
+st.title("Market-Making Simulator")
+st.sidebar.markdown(
+    "Created by Arvind Thonoli  |   [LinkedIn](https://www.linkedin.com/in/arvind-bijulal/)"
+)
+
 st.set_page_config(page_title="Market-Making Simulator", page_icon="📈", layout="wide")
 st.title("Market-Making Simulator")
 st.caption("Explore inventory-aware quoting, order arrivals, executions and mark-to-market P&L.")
